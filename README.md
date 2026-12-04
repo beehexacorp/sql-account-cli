@@ -1,6 +1,6 @@
 # SQL Account CLI
 
-The **SQL Account CLI** is a command-line tool designed to streamline the deployment, management, and exposure of the [SQL Account Rest API](https://github.com/beehexacorp/sqlaccountapi) application on Windows IIS. This tool automates common tasks such as deploying the application, setting up Cloudflare tunnels, and authenticating with SQL Account via REST API.
+The **SQL Account CLI** is a command-line tool designed to streamline the deployment, management, and exposure of the [SQL Account Rest API](https://github.com/beehexacorp/sql-account-rest-api) application on Windows IIS. This tool automates common tasks such as deploying the application, setting up Cloudflare tunnels, and authenticating with SQL Account via REST API.
 
 ---
 
@@ -21,7 +21,7 @@ The **SQL Account CLI** is a command-line tool designed to streamline the deploy
 
 ## Features
 
-- **Install**: Deploy the [SQL Account Rest API](https://github.com/beehexacorp/sqlaccountapi) application to IIS effortlessly.
+- **Install**: Deploy the [SQL Account Rest API](https://github.com/beehexacorp/sql-account-rest-api) application to IIS effortlessly.
 - **Expose**: Set up Cloudflare tunnels for secure remote access.
 - **Manage**: Control SQL Account integration services through a simple interface.
 - **Automate**: Simplify routine tasks such as authentication and application updates.
@@ -156,11 +156,17 @@ For local development:
 This project is implemented and maintained by the **HexaSync Team**.
 
 - **Fork and Contribute**: You are welcome to fork the repository, implement your features, and submit a pull request for review.
-- **File a Ticket**: If you encounter any issues, please file a ticket on the [GitHub repository](https://github.com/beehexacorp/sql-accounting-cli).
-- **Contact Support**: Reach out to our team at [support@hexasync.com](mailto:support@hexasync.com).
+- **File a Ticket**: If you encounter any issues, please file a ticket on the [GitHub repository](https://github.com/beehexacorp/sql-account-cli).
+- **Contact Support**: Reach out to our team at [hello@beehexa.com](mailto:hello@beehexa.com).
 
 ---
 
 ## License
 
-This project is open-source. Contributions are highly encouraged!
+This project is released under the [MIT License](LICENSE). Contributions are highly encouraged!
+
+---
+
+## About and contact
+
+Developed by [Beehexa](https://www.beehexa.com/). Questions and feedback: [hello@beehexa.com](mailto:hello@beehexa.com).
